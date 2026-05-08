@@ -1,0 +1,10 @@
+target/
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+.DS_Store
+# Guard against Gradle writing to a literal `~` dir when user.home is misresolved
+~/
+/~
